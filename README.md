@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Herin Patel 👋
 
-<!--
-**HerinP/HerinP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Computer Engineering Student** at Government Engineering College, Modasa, and an **aspiring Software Engineer**. I like solving complex problems, building clean code, and exploring low-level tools.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- **Languages:** Python, C, SQL (MySQL)
+- **Developer Tools & Environment:** Git, GitHub, VS Code, Windows Subsystem for Linux (WSL), Bash
+- **Core CS:** Data Structures & Algorithms, Problem Solving
+
+---
+
+### 📊 Highlights & Achievements
+- **LeetCode:** Solved 60+ problems.
+- **Environment:** Active user of WSL for Linux-based terminal workflows and Bash scripting.
+- **Currently Learning:** Git, GitHub, and full-stack integration with SQL.
+
+---
+
+### 📫 Connect with Me
+- **LinkedIn:** [linkedin.com/in/herin-patel-06oct07](https://www.linkedin.com/in/herin-patel-06oct07/)
+- **Email:** herinp06@gmail.com
